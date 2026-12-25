@@ -1,0 +1,11 @@
+DupeMod para Minecraft 1.18.2 (Forge 40.2.34)
+Este código ainda não foi compilado nem testado.
+
+Compilar no computador:
+1. Instale o JDK 17 e o Gradle 7.6.4.
+2. Nesta pasta, rode: gradle build
+3. O mod fica em build/libs/.
+
+Compilar pelo GitHub, sem instalar nada:
+1. Crie um repositório e envie o conteúdo desta pasta, incluindo a pasta .github.
+2. Abra a aba Actions, espere o "build" terminar e baixe o arquivo dupemod-forge-1.18.2.
